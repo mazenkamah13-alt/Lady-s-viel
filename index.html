@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر الأناقة - ملابس نسائية</title>
+    <style>
+        /* تنسيقات عامة */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        /* شريط التنقل */
+        header {
+            background-color: #fff;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff6b6b;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #555;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff6b6b;
+        }
+
+        /* شبكة المنتجات */
+        .container {
+            padding: 40px 10%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 15px;
+        }
+
+        .product-info h3 {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+
+        .price {
+            color: #ff6b6b;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        .btn-add {
+            background: #333;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .btn-add:hover {
+            background: #ff6b6b;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Lady;s Viel</div>
+    <nav>
+        <a href="#">الرئيسية</a>
+        <a href="#">فساتين</a>
+        <a href="#">أحذية</a>
+        <a href="#">اتصلي بنا</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=600" alt="فستان">
+        <div class="product-info">
+            <h3>فستان جاكيت صيفي أنيق</h3>
+            <p class="price">450 ج.م</p>
+            <button class="btn-add">إضافة للسلة</button>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=600" alt="جاكيت">
+        <div class="product-info">
+            <h3>بلوزة عصرية</h3>
+            <p class="price">320 ج.م</p>
+            <button class="btn-add">إضافة للسلة</button>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?q=80&w=600" alt="تيشيرت">
+        <div class="product-info">
+            <h3>طقم كاجوال</h3>
+            <p class="price">600 ج.م</p>
+            <button class="btn-add">إضافة للسلة</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // برمجة زر الإضافة للسلة (تنبيه بسيط كمثال)
+    const buttons = document.querySelectorAll('.btn-add');
+    buttons.forEach(button => {
+        button.addEventListener('click', () => {
+            alert('تم إضافة المنتج إلى سلة المشتريات بنجاح!');
+        });
+    });
+</script>
+
+</body>
+</html>
